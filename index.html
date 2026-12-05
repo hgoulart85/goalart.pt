@@ -225,13 +225,13 @@ html{scroll-behavior:auto}
 .orgs-pista{display:flex;width:max-content;animation:orgs-roda 80s linear infinite}
 .orgs-faixa:hover .orgs-pista,.orgs-faixa:focus-within .orgs-pista,.orgs.pausado .orgs-pista{animation-play-state:paused}
 .orgs-lista{display:flex;list-style:none;margin:0;padding:0}
-.orgs-lista li{position:relative;box-sizing:border-box;width:250px;min-height:116px;padding:26px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.orgs-lista li{position:relative;box-sizing:border-box;width:300px;min-height:100px;padding:24px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .orgs-lista li::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--cv);opacity:.7}
-.orgs-lista b{font-size:17px;line-height:1.3;font-weight:600;color:var(--tinta)}
+.orgs-lista b{font-size:17px;line-height:1.3;font-weight:600;color:var(--tinta);white-space:nowrap}
 .orgs-lista span{margin-top:6px;font-size:14px;color:var(--cobre);letter-spacing:.01em}
 .orgs-pausa .i-play{display:none}.orgs.pausado .orgs-pausa .i-pausa{display:none}.orgs.pausado .orgs-pausa .i-play{display:block;fill:currentColor;stroke:none}
 @keyframes orgs-roda{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (max-width:700px){.orgs-lista li{width:210px;padding:22px 20px}.orgs-lista b{font-size:16px}.orgs-pista{animation-duration:65s}}
+@media (max-width:700px){.orgs-lista li{width:270px;padding:20px 12px}.orgs-lista b{font-size:16px}.orgs-pista{animation-duration:65s}}
 @media (prefers-reduced-motion:reduce){.orgs-faixa{-webkit-mask-image:none;mask-image:none}.orgs-pista{animation:none;width:auto}.orgs-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.orgs-lista li{width:auto;min-height:0;align-items:flex-start;text-align:left;padding:16px 0;border-bottom:1px solid var(--linha)}.orgs-lista li::after{display:none}.orgs-lista[aria-hidden]{display:none}.orgs .orgs-pausa{display:none}}
 /* portas: autarquias e setor social */
 .portas{border-top:1px solid var(--linha);padding:44px 0 64px}
@@ -920,8 +920,8 @@ Mas o quê? E como?</span></h1>
 <div class="orgs rv">
 <div class="orgs-cab"><p class="orgs-tit" id="orgs-tit">Algumas organizações com quem já trabalhei</p><button type="button" class="depos-bt orgs-pausa" aria-label="Pausar a faixa de organizações"><svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7v10M15 7v10"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5l9 5.5-9 5.5z"/></svg></button></div>
 <div class="orgs-faixa"><div class="orgs-pista">
-<ul class="orgs-lista" aria-labelledby="orgs-tit"><li><b>A Casa do Comendador</b><span>Turismo e alojamento</span></li><li><b>Fumeiro da Ilha</b><span>Enchidos e distribuição</span></li><li><b>Orangeworks</b><span>Som e espetáculos</span></li><li><b>SITEMA</b><span>Manutenção de aeronaves</span></li><li><b>Sketch and Build</b><span>Projetos e construção</span></li><li><b>Santa Casa da Misericórdia das Lajes do Pico</b><span>Misericórdia</span></li><li><b>Santa Casa da Misericórdia de São Roque do Pico</b><span>Misericórdia</span></li><li><b>Câmara Municipal das Lajes do Pico</b><span>Autarquia</span></li></ul>
-<ul class="orgs-lista" aria-hidden="true"><li><b>A Casa do Comendador</b><span>Turismo e alojamento</span></li><li><b>Fumeiro da Ilha</b><span>Enchidos e distribuição</span></li><li><b>Orangeworks</b><span>Som e espetáculos</span></li><li><b>SITEMA</b><span>Manutenção de aeronaves</span></li><li><b>Sketch and Build</b><span>Projetos e construção</span></li><li><b>Santa Casa da Misericórdia das Lajes do Pico</b><span>Misericórdia</span></li><li><b>Santa Casa da Misericórdia de São Roque do Pico</b><span>Misericórdia</span></li><li><b>Câmara Municipal das Lajes do Pico</b><span>Autarquia</span></li></ul>
+<ul class="orgs-lista" aria-labelledby="orgs-tit"><li><b>A Casa do Comendador</b><span>Turismo e alojamento</span></li><li><b>Fumeiro da Ilha</b><span>Produção de enchidos</span></li><li><b>Orangeworks</b><span>Som e espetáculos</span></li><li><b>SITEMA</b><span>Manutenção de aeronaves</span></li><li><b>Sketch and Build</b><span>Projetos e construção</span></li><li><b>Santa Casa de São Roque do Pico</b><span>Setor social</span></li><li><b>Câmara Municipal das Lajes do Pico</b><span>Setor público</span></li></ul>
+<ul class="orgs-lista" aria-hidden="true"><li><b>A Casa do Comendador</b><span>Turismo e alojamento</span></li><li><b>Fumeiro da Ilha</b><span>Produção de enchidos</span></li><li><b>Orangeworks</b><span>Som e espetáculos</span></li><li><b>SITEMA</b><span>Manutenção de aeronaves</span></li><li><b>Sketch and Build</b><span>Projetos e construção</span></li><li><b>Santa Casa de São Roque do Pico</b><span>Setor social</span></li><li><b>Câmara Municipal das Lajes do Pico</b><span>Setor público</span></li></ul>
 </div></div>
 </div>
 </div>
