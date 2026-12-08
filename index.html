@@ -944,7 +944,6 @@ Mas o quê? E como?</span></h1>
 <button type="button" class="depos-bt depos-ant" aria-label="Testemunho anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg></button>
 <div class="depos-pts"><button type="button" class="depos-pt" aria-label="Testemunho 1" aria-current="true"></button><button type="button" class="depos-pt" aria-label="Testemunho 2"></button></div>
 <button type="button" class="depos-bt depos-seg" aria-label="Testemunho seguinte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></button>
-<button type="button" class="depos-bt depos-pausa" aria-label="Pausar a rotação dos testemunhos"><svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7v10M15 7v10"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5l9 5.5-9 5.5z"/></svg></button>
 </div>
 </div>
 <div class="orgs rv">
@@ -1109,32 +1108,20 @@ Mas o quê? E como?</span></h1>
 <script>
 (function(){
   [].slice.call(document.querySelectorAll('[data-depos]')).forEach(function(box){
-    var itens=[].slice.call(box.querySelectorAll('.depo')), pts=[].slice.call(box.querySelectorAll('.depos-pt'));
-    var pausa=box.querySelector('.depos-pausa'), atual=0, t=null, INTERVALO=8000;
+    var itens=[].slice.call(box.querySelectorAll('.depo')), pts=[].slice.call(box.querySelectorAll('.depos-pt')), atual=0;
     if(itens.length<2){ box.querySelector('.depos-ctl').hidden=true; return; }
-    var calmo=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var parado=calmo, suspenso=false;
     function mostrar(i){
       atual=(i+itens.length)%itens.length;
       itens.forEach(function(f,k){ var on=k===atual; f.classList.toggle('ativo',on); if(on){f.removeAttribute('aria-hidden');}else{f.setAttribute('aria-hidden','true');} });
       pts.forEach(function(p,k){ if(k===atual){p.setAttribute('aria-current','true');}else{p.removeAttribute('aria-current');} });
     }
-    function parar(){ if(t){clearInterval(t);t=null;} }
-    function arrancar(){ parar(); if(!parado && !suspenso && !document.hidden){ t=setInterval(function(){mostrar(atual+1);},INTERVALO); } }
-    function estado(){ box.classList.toggle('parado',parado); pausa.setAttribute('aria-label',parado?'Retomar a rotação dos testemunhos':'Pausar a rotação dos testemunhos'); box.querySelector('.depos-pista').setAttribute('aria-live',parado?'polite':'off'); }
-    box.querySelector('.depos-ant').addEventListener('click',function(){ mostrar(atual-1); arrancar(); });
-    box.querySelector('.depos-seg').addEventListener('click',function(){ mostrar(atual+1); arrancar(); });
-    pts.forEach(function(p,k){ p.addEventListener('click',function(){ mostrar(k); arrancar(); }); });
-    pausa.addEventListener('click',function(){ parado=!parado; estado(); arrancar(); });
-    box.addEventListener('mouseenter',function(){ suspenso=true; parar(); });
-    box.addEventListener('mouseleave',function(){ suspenso=false; arrancar(); });
-    box.addEventListener('focusin',function(){ suspenso=true; parar(); });
-    box.addEventListener('focusout',function(e){ if(!box.contains(e.relatedTarget)){ suspenso=false; arrancar(); } });
-    document.addEventListener('visibilitychange',arrancar);
+    box.querySelector('.depos-ant').addEventListener('click',function(){ mostrar(atual-1); });
+    box.querySelector('.depos-seg').addEventListener('click',function(){ mostrar(atual+1); });
+    pts.forEach(function(p,k){ p.addEventListener('click',function(){ mostrar(k); }); });
     var x0=null;
     box.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
-    box.addEventListener('touchend',function(e){ if(x0===null)return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ mostrar(atual+(dx<0?1:-1)); arrancar(); } x0=null; },{passive:true});
-    estado(); arrancar();
+    box.addEventListener('touchend',function(e){ if(x0===null)return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ mostrar(atual+(dx<0?1:-1)); } x0=null; },{passive:true});
+    box.querySelector('.depos-pista').setAttribute('aria-live','polite');
   });
 })();
 </script>
