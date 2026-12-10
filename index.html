@@ -529,6 +529,7 @@ h1 > [data-escrever] .cursor{background:var(--cv)!important}
 .nucleo-centro .en-c{display:block;margin-top:4px;font-size:17px;font-weight:400;color:var(--agua)}
 .nucleo-aneis h4 .en{font-weight:400;font-size:16px}
 .nucleo-centro .nucleo-lk:hover{color:#fff}
+
 /* lista de áreas no coaching executivo (10/12) */
 .nucleo-centro .areas-lista{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}
 .nucleo-centro .areas-lista li{position:relative;padding-left:20px;font-size:17px;line-height:1.45}
@@ -741,6 +742,26 @@ body{padding-bottom:76px}
 
 /* ícones dos passos no telemóvel: a flutuar à direita, sem tapar o texto (8/12) */
 @media (max-width:700px){.passos .ico-wm{position:relative;right:auto;top:auto;float:right;width:36px;height:36px;margin:2px 0 8px 14px}.passos h3{padding-right:0}.passos.p2-dec p{padding-right:0}}
+
+/* computador: bloco do coaching a toda a largura, texto das colunas maior, segurança junto ao botão (10/12) */
+.acoes .apoio{margin-top:0;flex-basis:100%}
+@media (min-width:901px){
+.acoes{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px 26px}
+.acoes .apoio{grid-column:2;grid-row:1;max-width:17em;font-size:16px;color:var(--pet)}
+.acoes .lk{grid-column:1;grid-row:2;justify-self:start}
+}
+@media (min-width:861px){
+.nucleo-grid{grid-template-columns:1fr;gap:44px}
+.nucleo-centro{padding:44px 48px 40px}
+.nucleo-centro .areas-lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 44px;margin-top:20px}
+.nucleo-centro .areas-lista li{font-size:18px}
+.nucleo-centro .areas-lista b{font-size:20px;margin-bottom:4px}
+.nucleo-centro>p:last-child:not(.etq-c){margin-top:28px;max-width:44em}
+.nucleo-aneis .aneis-lista{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+}
+@media (min-width:1101px){.nucleo-centro .areas-lista{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:981px){.passos p{font-size:18px}.aneis-lista li{font-size:18px}}
+@media (min-width:901px) and (max-height:860px){.hero{padding-top:28px;padding-bottom:48px}.acoes{margin-top:26px}.hero .lead{margin-top:20px}}
 </style>
 <script>if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('escreve-titulo');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://goalart.pt/#goalart", "name": "GOALart", "slogan": "A arte de transformar objetivos em resultados", "url": "https://goalart.pt/", "image": "https://goalart.pt/img/partilha.jpg", "logo": "https://goalart.pt/img/goalart_horizontal_positivo.svg", "description": "Coaching executivo feito por quem conhece bem o terreno: ajuda a transformar organizações a partir de quem as lidera e, quando é preciso, trabalha também com o cliente os processos e os números. A partir dos Açores, para empresários, IPSS e organizações.", "email": "geral@goalart.pt", "telephone": "+351919534748", "address": {"@type": "PostalAddress", "streetAddress": "Rua Dr. Machado Serpa, 9", "postalCode": "9930-146", "addressLocality": "Lajes do Pico", "addressRegion": "Açores", "addressCountry": "PT"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Açores"}, {"@type": "Country", "name": "Portugal"}], "founder": {"@id": "https://goalart.pt/#hugo"}, "parentOrganization": {"@type": "Organization", "name": "Ávila Goulart, Unipessoal Lda", "url": "https://avilagoulart.pt/"}, "knowsAbout": ["Gestão de PME", "Direção financeira", "Desenvolvimento de lideranças", "Organização e processos", "Coaching executivo", "Coaching de equipa", "Gestão de IPSS", "Gestão autárquica", "Inteligência artificial na gestão"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Serviços", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Coaching executivo", "url": "https://goalart.pt/#coaching"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Direção a tempo parcial", "url": "https://goalart.pt/outras-formas.html#direcao"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Projetos de consultoria e formação", "url": "https://goalart.pt/outras-formas.html#projetos"}}]}}, {"@type": "Person", "@id": "https://goalart.pt/#hugo", "name": "Hugo Ávila Goulart", "jobTitle": "Coach executivo e consultor de gestão", "worksFor": {"@id": "https://goalart.pt/#goalart"}, "homeLocation": {"@type": "Place", "name": "Lajes do Pico, Açores"}, "description": "Coach executivo certificado, consultor de gestão e formador. Mais de 15 anos em funções de direção nos Açores, incluindo 12 anos como Secretário-Geral e Diretor Financeiro da Santa Casa da Misericórdia das Lajes do Pico e 3 anos como Diretor de Pessoas e Operações na AZx. Combina coaching executivo e consultoria.", "sameAs": ["https://www.linkedin.com/in/avilagoulart/", "https://www.instagram.com/hugo.avilagoulart"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Afinal, o que faz um coach executivo?", "acceptedAnswer": {"@type": "Answer", "text": "Faz por quem lidera o que um bom treinador faz por um atleta: observa, desafia e ajuda a treinar o que faz a diferença. As decisões são sempre tuas, e o trabalho do coach acontece nos bastidores. O consultor traz respostas; o coach ajuda-te a encontrar as tuas. Combino os dois papéis e digo-te sempre em qual deles estou."}}, {"@type": "Question", "name": "Quanto custa e quem paga?", "acceptedAnswer": {"@type": "Answer", "text": "Preço fechado para o trabalho que combinarmos, acordado antes de começarmos e definido depois da reunião inicial e, quando o há, do diagnóstico, em função do que é preciso fazer. Paga quem contrata: a própria pessoa ou a organização. Quando é a organização, os objetivos são acordados a três (eu, a pessoa acompanhada e a organização)."}}, {"@type": "Question", "name": "Trabalhas com organizações públicas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Desenvolvo programas para executivos, dirigentes e chefias que lideram dentro de ciclos políticos e orçamentais exigentes, diretamente ou em parceria. Trabalho com quem lidera, seja qual for o quadrante político: o meu compromisso é sempre com a organização e com as pessoas."}}, {"@type": "Question", "name": "Quanto tempo dura?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria dos casos, começamos pelo diagnóstico: uma primeira fase curta, em que ficas a conhecer a forma como trabalho antes de decidires continuar. Noutros, o diagnóstico é feito já dentro do processo. Em qualquer dos casos, a duração fica combinada no acordo e revemo-la sempre que alcançamos um novo patamar."}}, {"@type": "Question", "name": "É presencial ou à distância?", "acceptedAnswer": {"@type": "Answer", "text": "A maior parte do trabalho é feita à distância. As sessões presenciais acontecem quando o contexto o justifica, e muitos processos combinam as duas formas."}}, {"@type": "Question", "name": "Como sabemos que está a resultar?", "acceptedAnswer": {"@type": "Answer", "text": "Como em qualquer treino, medimos. A partir do desafio concreto, definimos indicadores que nos permitem perceber se a transformação está a acontecer na liderança, nas pessoas, nos processos e nos resultados. Medimos no início e revemos de seis em seis meses. Mas, muitas vezes, o primeiro sinal não aparece nos números: é voltares a ter tempo e cabeça para ti e para quem mais importa."}}, {"@type": "Question", "name": "O que acontece ao que te conto?", "acceptedAnswer": {"@type": "Answer", "text": "Fica entre nós. No coaching executivo, o que me dizes nas sessões individuais nunca é partilhado com a organização; à liderança chegam objetivos, progressos e padrões gerais."}}]}]}</script>
@@ -790,8 +811,8 @@ Mas o quê? E como?</span></h1>
 <div class="acoes hl d4">
 <a class="btn btn-c" href="#contacto">Pedir reunião inicial</a>
 <a class="lk" href="#situacoes">Ver o que resolvo</a>
+<p class="apoio"><img class="apoio-foto" src="img/hugo-contacto.jpg" alt="" width="160" height="160" decoding="async"><span>Uma hora, gratuita e sem compromisso.<br>Presencial ou à distância.</span></p>
 </div>
-<p class="apoio hl d4"><img class="apoio-foto" src="img/hugo-contacto.jpg" alt="" width="160" height="160" decoding="async"><span>Uma hora, gratuita e sem compromisso.<br>Presencial ou à distância.</span></p>
 </div>
 <div>
 <figure class="mapa"><svg class="alvo alvo-dentro" viewBox="0 0 520 520" role="img" aria-label="Alvo da GOALart com um coração ao centro: o pulso nasce no líder e chega à equipa e à organização, de dentro para fora. Toque para pausar a animação." tabindex="0" focusable="false">
