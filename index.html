@@ -529,6 +529,11 @@ h1 > [data-escrever] .cursor{background:var(--cv)!important}
 .nucleo-centro .en-c{display:block;margin-top:4px;font-size:17px;font-weight:400;color:var(--agua)}
 .nucleo-aneis h4 .en{font-weight:400;font-size:16px}
 .nucleo-centro .nucleo-lk:hover{color:#fff}
+/* lista de áreas no coaching executivo (10/12) */
+.nucleo-centro .areas-lista{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}
+.nucleo-centro .areas-lista li{position:relative;padding-left:20px;font-size:17px;line-height:1.45}
+.nucleo-centro .areas-lista b{display:block;font-weight:600;color:#fff}
+.nucleo-centro .areas-lista li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--champ)}
 .nucleo-aneis>div{margin-top:22px;padding:2px 0 2px 20px;border-left:3px solid var(--agua)}
 .nucleo-aneis h4{margin:0;font-size:20px;font-weight:600;color:var(--pet)}
 .nucleo-aneis p{margin-top:6px;font-size:17px;line-height:1.55}
@@ -816,7 +821,7 @@ Mas o quê? E como?</span></h1>
 <details class="linha rv"><summary><h3>«Passo o dia a apagar fogos.»</h3><span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Tudo chega a ti e as tarefas multiplicam-se? Não há tempo para planear, os planos que existem não se cumprem e o importante fica sempre para depois?</p><p class="depois">E se o teu dia tivesse espaço para o que é importante, e os planos se cumprissem?</p></div></details>
 <details class="linha rv"><summary><h3>«Há decisões que não consigo partilhar com ninguém.»</h3><span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Nem com a equipa, nem em casa? Falta-te alguém de fora, de confiança, com quem possas pensar sem filtros e ver o que sozinho não consegues ver?</p><p class="depois">E se tivesses com quem pensar antes de decidir, e decidisses com mais tranquilidade?</p></div></details>
 </div>
-<div class="sit-fim rv"><p>Cada organização precisa de uma resposta à sua medida.<br>É para isso que serve o diagnóstico.</p><a class="btn btn-ch" href="#contacto">Pedir reunião inicial</a></div>
+<div class="sit-fim rv"><p>Cada organização precisa de uma resposta à sua medida.<br>É para isso que serve o diagnóstico.</p><a class="btn btn-ch" href="#contacto">Vamos conversar?</a></div>
 </div>
 </section>
 
@@ -874,9 +879,16 @@ Mas o quê? E como?</span></h1>
 <h2 class="rv nucleo-tit"><span class="nt-forte">Coaching executivo</span> <span class="nt-leve">feito por quem conhece bem o terreno.</span></h2>
 <p class="nucleo-lead rv">Ajudo a transformar organizações a partir de quem as lidera: empresas, IPSS e organizações públicas.</p>
 <div class="nucleo-grid">
-<div class="nucleo-centro rv"><p class="etq-c">Abordagem principal</p><h3>Coaching executivo, um para um <span class="en-c">(executive coaching)</span></h3><p>As decisões difíceis, as conversas que adias (e que podemos ensaiar antes de acontecerem), o que delegar, as prioridades, a comunicação, a forma de liderar, as dúvidas e os receios. Cada pessoa tem o seu plano individual, como um plano de treino: objetivos definidos no início e revistos ao longo do processo.</p></div>
+<div class="nucleo-centro rv"><p class="etq-c">Abordagem principal</p><h3>Coaching executivo, um para um <span class="en-c">(executive coaching)</span></h3><p>Em que trabalhamos:</p><ul class="areas-lista">
+<li><b>Estratégia</b>O que faz sentido fazer, porquê e como.</li>
+<li><b>Tomada de decisão</b>Decidir com clareza e método, sobretudo nas situações difíceis.</li>
+<li><b>Gestão do tempo</b>Planear, priorizar e deixar de viver a apagar fogos.</li>
+<li><b>Comunicação</b>Reuniões produtivas e conversas difíceis bem preparadas.</li>
+<li><b>Liderança da equipa</b>Delegar, responsabilizar e acompanhar, para que a equipa assuma o que hoje fica à tua espera.</li>
+<li><b>Gestão da organização</b>Pessoas, processos e números ao serviço dos resultados.</li>
+</ul><p>Cada pessoa tem o seu plano individual, como um plano de treino: objetivos definidos no início e revistos ao longo do processo.</p></div>
 <div class="nucleo-aneis rv"><p class="etq-c">Abordagens complementares</p><ul class="aneis-lista">
-<li><b>Coaching estratégico e de negócio</b>Estratégia e gestão: pessoas, processos, números, estrutura e crescimento.</li>
+<li><b>Coaching estratégico e de negócio</b>O foco passa de quem lidera para o próprio negócio: modelo, estrutura e crescimento.</li>
 <li><b>Coaching de equipa</b>Alinhar a equipa de liderança: comunicação, prioridades, responsabilidades e decisões.</li>
 <li><b>Com toda a organização</b>Pode combinar as três abordagens com formação para chefias e equipas, num só processo para toda a organização.</li>
 </ul></div>
@@ -1124,7 +1136,7 @@ Mas o quê? E como?</span></h1>
   });
 })();
 </script>
-<a class="cta-fixo" href="#contacto" aria-hidden="true" tabindex="-1">Pedir reunião inicial</a>
+<a class="cta-fixo" href="#contacto" aria-hidden="true" tabindex="-1">Vamos conversar?</a>
 <script>
 (function(){
   var b=document.querySelector('.cta-fixo'); if(!b||!('IntersectionObserver' in window)) { if(b) b.classList.add('on'); return; }
