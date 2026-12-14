@@ -582,6 +582,8 @@ h1 > [data-escrever] .cursor{background:var(--cv)!important}
 .depos-pt{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:var(--linha);cursor:pointer;transition:background-color .25s ease,transform .25s ease}
 .depos-pt[aria-current="true"]{background:var(--cv);transform:scale(1.15)}
 @media (prefers-reduced-motion:reduce){.depos-pista>.depo{transition:none}}
+/* etiqueta da perspetiva em cada testemunho (14/12) */
+.depo p.depo-etq{margin:0 0 12px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--cobre)}
 /* afinações tipográficas (auditoria 23/11): escala de subtítulos em três níveis, títulos mais compactos, etiquetas uniformes */
 h3,h4{line-height:1.25}
 .linha h3,.sit .linha h3,.manif .linha h3{font-size:clamp(23px,2.2vw,30px);line-height:1.2}
@@ -965,19 +967,24 @@ Mas o quê? E como?</span></h1>
 </div>
 </section>
 
-<section class="prova">
+<section class="prova" id="testemunhos">
 <div class="wrap">
-<h2 class="t-l pet rv">O que dizem do meu trabalho?</h2>
-<div class="depos rv" data-depos aria-roledescription="carrossel" aria-label="Testemunhos de clientes">
+<h2 class="t-l pet rv">Como é trabalhar comigo?</h2>
+<!-- 14/12/2026: secção única de testemunhos do site, com todas as perspetivas (coaching executivo primeiro); «Outras formas» remete para aqui -->
+<div class="depos rv" data-depos aria-roledescription="carrossel" aria-label="Testemunhos">
 <div class="depos-pista" aria-live="off">
 <!-- Testemunho autorizado por escrito pelo cliente a 23/11/2026, com atribuição a Sketch and Build -->
-<figure class="depo ativo" role="group" aria-roledescription="testemunho" aria-label="1 de 2"><blockquote><p>«O trabalho que temos desenvolvido tem sido fundamental para o nosso crescimento, abrindo novos horizontes e permitindo visualizar com clareza os patamares que queremos alcançar. As minhas expectativas foram totalmente superadas.»</p></blockquote><figcaption>Sketch and Build · Construção e projetos</figcaption></figure>
+<figure class="depo ativo" role="group" aria-roledescription="testemunho" aria-label="1 de 4"><p class="depo-etq">Coaching executivo</p><blockquote><p>«O trabalho que temos desenvolvido tem sido fundamental para o nosso crescimento, abrindo novos horizontes e permitindo visualizar com clareza os patamares que queremos alcançar. As minhas expectativas foram totalmente superadas.»</p></blockquote><figcaption>Sketch and Build · Construção e projetos</figcaption></figure>
 <!-- Testemunho autorizado por escrito (WhatsApp) a 23/11/2026, em resposta à proposta «Miguel Pereira, empresário» -->
-<figure class="depo" role="group" aria-roledescription="testemunho" aria-label="2 de 2" aria-hidden="true"><blockquote><p>«Serviu para pensar de forma diferente e ver outros pontos de vista. Mudou a minha postura e o meu discurso, e otimizou a forma como penso.»</p></blockquote><figcaption>Miguel Pereira · Empresário</figcaption></figure>
+<figure class="depo" role="group" aria-roledescription="testemunho" aria-label="2 de 4" aria-hidden="true"><p class="depo-etq">Coaching executivo</p><blockquote><p>«Serviu para pensar de forma diferente e ver outros pontos de vista. Mudou a minha postura e o meu discurso, e otimizou a forma como penso.»</p></blockquote><figcaption>Miguel Pereira · Empresário</figcaption></figure>
+<!-- Testemunho escrito pela própria e enviado ao Hugo a 13/12/2026 para o site. ATENÇÃO: publicar só depois de confirmada por escrito a identificação «Ana Jorge, antiga Provedora da Santa Casa da Misericórdia das Lajes do Pico» (registar aqui a data). Não é testemunho de cliente: o Hugo foi Secretário-Geral da instituição. -->
+<figure class="depo" role="group" aria-roledescription="testemunho" aria-label="3 de 4" aria-hidden="true"><p class="depo-etq">Direção</p><blockquote><p>«Enquanto Provedora da Santa Casa da Misericórdia das Lajes do Pico, tive o privilégio de contar com o Hugo como Secretário-Geral. Sempre reconheci nele uma notável visão estratégica, um particular rigor de pensamento e uma invulgar sensibilidade nas relações humanas, qualidades que fizeram dele um profissional de excelência e alguém em quem pude depositar inteira confiança. Da admiração profissional nasceu uma amizade que o tempo e a distância têm preservado.»</p></blockquote><figcaption>Ana Jorge · Antiga Provedora da Santa Casa da Misericórdia das Lajes do Pico</figcaption></figure>
+<!-- Testemunho autorizado por escrito (WhatsApp) a 03/12/2026: texto final e identificação «Mauro Fernandez, Empresário»; passou de «Outras formas» para aqui a 14/12/2026 -->
+<figure class="depo" role="group" aria-roledescription="testemunho" aria-label="4 de 4" aria-hidden="true"><p class="depo-etq">Formação</p><blockquote><p>«A formação ajudou-me a compreender mais a fundo a importância da comunicação e de uma boa liderança no trabalho em equipa. O Hugo deu-nos ferramentas para sermos melhores líderes, obtermos melhores resultados e melhorarmos as relações dentro da empresa. Foi uma formação que me enriqueceu em todos os sentidos.»</p></blockquote><figcaption>Mauro Fernandez · Empresário</figcaption></figure>
 </div>
 <div class="depos-ctl">
 <button type="button" class="depos-bt depos-ant" aria-label="Testemunho anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg></button>
-<div class="depos-pts"><button type="button" class="depos-pt" aria-label="Testemunho 1" aria-current="true"></button><button type="button" class="depos-pt" aria-label="Testemunho 2"></button></div>
+<div class="depos-pts"><button type="button" class="depos-pt" aria-label="Testemunho 1" aria-current="true"></button><button type="button" class="depos-pt" aria-label="Testemunho 2"></button><button type="button" class="depos-pt" aria-label="Testemunho 3"></button><button type="button" class="depos-pt" aria-label="Testemunho 4"></button></div>
 <button type="button" class="depos-bt depos-seg" aria-label="Testemunho seguinte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></button>
 </div>
 </div>
